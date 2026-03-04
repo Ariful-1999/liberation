@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interview</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> 
+</head>
+<body>
+    <!-- nav start -->
+     <div class="navbar bg-base-100 shadow-sm">
+  <div class="navbar-start">
+    <div class="dropdown">
+      <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+      </div>
+      <ul
+        tabindex="-1"
+        class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+         <li><a href="index.html">Home</a></li>
+      <li><a href="document.html">Documents</a></li>
+       <li><a href="interview.html">Interviews</a></li>
+        <li><a href="photo.html">Photographs</a></li>
+         <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <a class="btn btn-ghost text-xl"><img class="w-20 h-15" src="asset/logo.jpg" alt=""></a>
+  </div>
+  <div class="navbar-center hidden lg:flex ">
+    <ul class="menu menu-horizontal px-1">
+      <li class="text-2xl text-blue-700 hover:bg-red-300"><a href="index.html">Home</a></li>
+      <li class="text-2xl text-green-600"><a href="document.html">Documents</a></li>
+       <li class="text-2xl text-pink-400"><a href="interview.html">Interviews</a></li>
+        <li class="text-2xl text-red-400"><a href="photo.html">Photographs</a></li>
+         <li class="text-2xl text-purple-400"><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+  <div class="navbar-end">
+    <a class="btn">Login</a>
+  </div>
+</div>
+
+<!-- interview start -->
+ <div class="parent flex gap-10 place-items-center ml-14 mt-5 mb-5">
+  <div class="card bg-base-100 w-96 shadow-sm">
+  <figure>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/K7ni1tDWIY4?si=pQXyvFhhzFaGGxER" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </figure>
+  <div class="card-body">
+    <h2 class="card-title">Interview-1</h2>
+    <!-- Open the modal using ID.showModal() method -->
+<button class="btn bg-blue-400" onclick="my_modal_1.showModal()">Click here to see details of the interviewer</button>
+<dialog id="my_modal_1" class="modal">
+  <div class="modal-box">
+    <h3 class="text-lg font-bold text-blue-400">Md.Sheikh Migib</h3>
+    <p class="py-4">Lorem ipsum dolor sit amet consectetur adipisicing elit. A nostrum molestiae, ut eaque atque eum distinctio quaerat in. Debitis totam at modi incidunt quaerat, cupiditate assumenda inventore, eum, ducimus dolore maiores commodi hic laboriosam dolor deleniti ad repellendus blanditiis ex quisquam consequatur ullam tenetur. Saepe magnam cupiditate assumenda voluptatum dolore consequatur eligendi id? Quis animi blanditiis voluptate assumenda ex sed. Accusamus, facere nihil quae reprehenderit, necessitatibus omnis quis quasi quaerat earum velit quo. Dolorum facilis optio sed error itaque ad alias, corporis ea esse. Qui fuga laborum nobis voluptas. Ut tempore fugit omnis quibusdam quia enim inventore impedit! Sequi veritatis labore magni amet veniam cupiditate illo eligendi, molestiae in fuga sit aliquam distinctio dolorum. Illo expedita ipsam dolore maxime facere, quisquam quaerat qui, nesciunt porro laboriosam aut. Fuga reiciendis in veritatis suscipit dolor iure accusantium veniam ratione! Natus modi voluptates deleniti, ex reprehenderit corporis voluptatem id illum, quibusdam alias sunt vero perspiciatis voluptatibus quia qui nihil itaque, tenetur distinctio? Laborum fugit, nam qui perferendis recusandae omnis doloremque minus non impedit at, ab asperiores rem inventore cum voluptate consequatur sequi cupiditate voluptas dolores, officiis corporis ut nemo! Labore consectetur voluptatem, dicta voluptatibus aliquid praesentium vitae facere, enim earum et doloremque nesciunt.</p>
+    <div class="modal-action">
+      <form method="dialog">
+        <!-- if there is a button in form, it will close the modal -->
+        <button class="btn">Close</button>
+      </form>
+    </div>
+  </div>
+</dialog>
+    </div>
+  </div>
+   <div class="card bg-base-100 w-96 shadow-sm">
+  <figure>
+   <iframe width="560" height="315" src="https://www.youtube.com/embed/TknaP9ADCtE?si=VEaM3yBbeB6PboGE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </figure>
+  <div class="card-body">
+    <h2 class="card-title">Interview-1</h2>
+    <!-- Open the modal using ID.showModal() method -->
+<button class="btn bg-blue-400" onclick="my_modal_2.showModal()">Click here to see details of the interviewer</button>
+<dialog id="my_modal_2" class="modal">
+  <div class="modal-box">
+    <h3 class="text-lg font-bold text-blue-400">Md.Sheikh Migib</h3>
+    <p class="py-4">Lorem ipsum dolor sit amet consectetur adipisicing elit. A nostrum molestiae, ut eaque atque eum distinctio quaerat in. Debitis totam at modi incidunt quaerat, cupiditate assumenda inventore, eum, ducimus dolore maiores commodi hic laboriosam dolor deleniti ad repellendus blanditiis ex quisquam consequatur ullam tenetur. Saepe magnam cupiditate assumenda voluptatum dolore consequatur eligendi id? Quis animi blanditiis voluptate assumenda ex sed. Accusamus, facere nihil quae reprehenderit, necessitatibus omnis quis quasi quaerat earum velit quo. Dolorum facilis optio sed error itaque ad alias, corporis ea esse. Qui fuga laborum nobis voluptas. Ut tempore fugit omnis quibusdam quia enim inventore impedit! Sequi veritatis labore magni amet veniam cupiditate illo eligendi, molestiae in fuga sit aliquam distinctio dolorum. Illo expedita ipsam dolore maxime facere, quisquam quaerat qui, nesciunt porro laboriosam aut. Fuga reiciendis in veritatis suscipit dolor iure accusantium veniam ratione! Natus modi voluptates deleniti, ex reprehenderit corporis voluptatem id illum, quibusdam alias sunt vero perspiciatis voluptatibus quia qui nihil itaque, tenetur distinctio? Laborum fugit, nam qui perferendis recusandae omnis doloremque minus non impedit at, ab asperiores rem inventore cum voluptate consequatur sequi cupiditate voluptas dolores, officiis corporis ut nemo! Labore consectetur voluptatem, dicta voluptatibus aliquid praesentium vitae facere, enim earum et doloremque nesciunt.</p>
+    <div class="modal-action">
+      <form method="dialog">
+        <!-- if there is a button in form, it will close the modal -->
+        <button class="btn">Close</button>
+      </form>
+    </div>
+  </div>
+</dialog>
+    </div>
+  </div>
+   <div class="card bg-base-100 w-96 shadow-sm">
+  <figure>
+   <iframe width="560" height="315" src="https://www.youtube.com/embed/fijJXamU8Fg?si=81-FtErYI14Y7yeu" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </figure>
+  <div class="card-body">
+    <h2 class="card-title">Interview-1</h2>
+    <!-- Open the modal using ID.showModal() method -->
+<button class="btn bg-blue-400" onclick="my_modal_3.showModal()">Click here to see details of the interviewer</button>
+<dialog id="my_modal_3" class="modal">
+  <div class="modal-box">
+    <h3 class="text-lg font-bold text-blue-400">Md.Sheikh Migib</h3>
+    <p class="py-4">Lorem ipsum dolor sit amet consectetur adipisicing elit. A nostrum molestiae, ut eaque atque eum distinctio quaerat in. Debitis totam at modi incidunt quaerat, cupiditate assumenda inventore, eum, ducimus dolore maiores commodi hic laboriosam dolor deleniti ad repellendus blanditiis ex quisquam consequatur ullam tenetur. Saepe magnam cupiditate assumenda voluptatum dolore consequatur eligendi id? Quis animi blanditiis voluptate assumenda ex sed. Accusamus, facere nihil quae reprehenderit, necessitatibus omnis quis quasi quaerat earum velit quo. Dolorum facilis optio sed error itaque ad alias, corporis ea esse. Qui fuga laborum nobis voluptas. Ut tempore fugit omnis quibusdam quia enim inventore impedit! Sequi veritatis labore magni amet veniam cupiditate illo eligendi, molestiae in fuga sit aliquam distinctio dolorum. Illo expedita ipsam dolore maxime facere, quisquam quaerat qui, nesciunt porro laboriosam aut. Fuga reiciendis in veritatis suscipit dolor iure accusantium veniam ratione! Natus modi voluptates deleniti, ex reprehenderit corporis voluptatem id illum, quibusdam alias sunt vero perspiciatis voluptatibus quia qui nihil itaque, tenetur distinctio? Laborum fugit, nam qui perferendis recusandae omnis doloremque minus non impedit at, ab asperiores rem inventore cum voluptate consequatur sequi cupiditate voluptas dolores, officiis corporis ut nemo! Labore consectetur voluptatem, dicta voluptatibus aliquid praesentium vitae facere, enim earum et doloremque nesciunt.</p>
+    <div class="modal-action">
+      <form method="dialog">
+        <!-- if there is a button in form, it will close the modal -->
+        <button class="btn">Close</button>
+      </form>
+    </div>
+  </div>
+</dialog>
+    </div>
+  </div>
+</div>
+ </div>
+
+<!-- footer start -->
+ <footer class="footer sm:footer-horizontal footer-center bg-base-300 text-base-content p-4">
+  <aside>
+    <p>Copyright ©-2026, <span id="id1"></span> - All right reserved by Md. Abdullah Al Yousuf</p>
+  </aside>
+</footer>
+
+
+<script src="main.js"></script>
+</body>
+</html>
